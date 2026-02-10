@@ -1,0 +1,142 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+
+    /* Light mode colors */
+    --background: 220 20% 97%;
+    --foreground: 220 20% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 10%;
+    --primary: 220 20% 10%;
+    --primary-foreground: 220 20% 98%;
+    --secondary: 220 14% 92%;
+    --secondary-foreground: 220 20% 10%;
+    --muted: 220 14% 94%;
+    --muted-foreground: 220 10% 46%;
+    --accent: 214 100% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 14% 88%;
+    --input: 220 14% 88%;
+    --ring: 214 100% 50%;
+    --chart-1: 214 100% 50%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.875rem;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 220 20% 10%;
+    --sidebar-primary: 214 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 14% 94%;
+    --sidebar-accent-foreground: 220 20% 10%;
+    --sidebar-border: 220 14% 90%;
+    --sidebar-ring: 214 100% 50%;
+
+    /* Glass morphism light mode */
+    --glass-bg: rgba(255, 255, 255, 0.72);
+    --glass-border: rgba(255, 255, 255, 0.5);
+    --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+    --glass-subtle-bg: rgba(255, 255, 255, 0.5);
+    --glass-subtle-border: rgba(255, 255, 255, 0.35);
+    --glass-strong-bg: rgba(255, 255, 255, 0.85);
+    --glass-strong-border: rgba(255, 255, 255, 0.6);
+    --glass-strong-shadow: 0 8px 40px rgba(0, 0, 0, 0.08);
+  }
+
+  .dark {
+    color-scheme: dark;
+
+    /* Dark mode colors */
+    --background: 220 15% 8%;
+    --foreground: 220 13% 92%;
+    --card: 220 13% 12%;
+    --card-foreground: 220 13% 92%;
+    --popover: 220 13% 12%;
+    --popover-foreground: 220 13% 92%;
+    --primary: 220 13% 92%;
+    --primary-foreground: 220 15% 8%;
+    --secondary: 220 12% 20%;
+    --secondary-foreground: 220 13% 92%;
+    --muted: 220 12% 20%;
+    --muted-foreground: 220 10% 65%;
+    --accent: 214 100% 60%;
+    --accent-foreground: 220 15% 8%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 220 15% 8%;
+    --border: 220 12% 18%;
+    --input: 220 12% 18%;
+    --ring: 214 100% 60%;
+    --chart-1: 214 100% 60%;
+    --chart-2: 173 58% 45%;
+    --chart-3: 197 37% 30%;
+    --chart-4: 43 74% 70%;
+    --chart-5: 27 87% 72%;
+    --sidebar-background: 220 15% 8%;
+    --sidebar-foreground: 220 13% 92%;
+    --sidebar-primary: 214 100% 60%;
+    --sidebar-primary-foreground: 220 15% 8%;
+    --sidebar-accent: 220 12% 20%;
+    --sidebar-accent-foreground: 220 13% 92%;
+    --sidebar-border: 220 12% 18%;
+    --sidebar-ring: 214 100% 60%;
+
+    /* Glass morphism dark mode */
+    --glass-bg: rgba(25, 28, 40, 0.72);
+    --glass-border: rgba(255, 255, 255, 0.15);
+    --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    --glass-subtle-bg: rgba(25, 28, 40, 0.5);
+    --glass-subtle-border: rgba(255, 255, 255, 0.1);
+    --glass-strong-bg: rgba(25, 28, 40, 0.85);
+    --glass-strong-border: rgba(255, 255, 255, 0.2);
+    --glass-strong-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+  }
+
+  .glass-subtle {
+    background: var(--glass-subtle-bg);
+    backdrop-filter: blur(12px) saturate(150%);
+    -webkit-backdrop-filter: blur(12px) saturate(150%);
+    border: 1px solid var(--glass-subtle-border);
+  }
+
+  .glass-strong {
+    background: var(--glass-strong-bg);
+    backdrop-filter: blur(40px) saturate(200%);
+    -webkit-backdrop-filter: blur(40px) saturate(200%);
+    border: 1px solid var(--glass-strong-border);
+    box-shadow: var(--glass-strong-shadow);
+  }
+}
